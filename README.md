@@ -30,6 +30,8 @@ I am a **Junior Web Developer** 💻
 
 - I like **watching movies and series**
   - Link Click 🔗
+  - The Apothecary Diaries 🍃
+  - Sōsō no Frieren 🤍🌷💙
   - Coraline 🎥
 
 ---
